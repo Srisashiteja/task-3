@@ -280,3 +280,33 @@ if (document.readyState === "loading") {
 } else {
     initializeCanteenPage();
 }
+
+// Typewriter Animation using Typed.js
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const typewriter = document.getElementById("typewriter");
+
+    if (typewriter && typeof Typed !== "undefined") {
+
+        new Typed("#typewriter", {
+            strings: [
+                "Fresh Food, Best Quality!",
+                "Enjoy Delicious Meals!",
+                "Affordable Prices!",
+                "Welcome to RGUKT Canteen!"
+            ],
+
+            typeSpeed: 50,
+            backSpeed: 30,
+            backDelay: 1000,
+            loop: true,
+            showCursor: true,
+            cursorChar: "|"
+        });
+
+    }
+
+});
+
+

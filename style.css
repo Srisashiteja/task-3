@@ -213,3 +213,78 @@ footer {
         align-items: flex-start;
     }
 }
+
+/* Typewriter Animation - Golden Theme */
+
+#home h3 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    min-height: 40px;
+    letter-spacing: 1px;
+}
+
+/* Animated Text */
+#typewriter {
+    color: #8a6500;
+    font-weight: bold;
+    text-shadow: 1px 2px 4px rgba(138, 101, 0, 0.20);
+}
+
+/* Blinking Cursor */
+.typed-cursor {
+    color: #d4a017;
+    font-size: 30px;
+    font-weight: bold;
+    animation: blink 0.7s infinite;
+}
+
+/* Cursor Animation */
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Text Glow Animation */
+#typewriter {
+    animation: goldenGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes goldenGlow {
+    from {
+        text-shadow: 0 0 3px rgba(138, 101, 0, 0.15);
+    }
+
+    to {
+        text-shadow: 0 0 12px rgba(212, 160, 23, 0.55);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    #home h3 {
+        font-size: 20px;
+        min-height: 30px;
+    }
+
+    .typed-cursor {
+        font-size: 22px;
+    }
+}
+
+/* Accessibility: Reduce Animation */
+@media (prefers-reduced-motion: reduce) {
+    #typewriter,
+    .typed-cursor {
+        animation: none;
+    }
+}
+
+
