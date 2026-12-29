@@ -286,5 +286,27 @@ footer {
         animation: none;
     }
 }
+/* Particles Background */
 
+#home {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Keep Home Content Above Particles */
+
+#home > :not(#particles-js) {
+    position: relative;
+    z-index: 1;
+}
 

@@ -309,4 +309,115 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+/* =====================================
+   PARTICLES.JS ANIMATION ON HOME PAGE
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Check whether Particles.js library is loaded
+    if (typeof particlesJS !== "undefined") {
+
+        particlesJS("particles-js", {
+
+            particles: {
+
+                // Number of particles
+                number: {
+                    value: 100,
+                    density: {
+                        enable: true,
+                        value_area: 800
+                    }
+                },
+
+                // Golden theme colours
+                color: {
+                    value: ["#d4a017", "#8a6500", "#f4c542"]
+                },
+
+                // Particle shape
+                shape: {
+                    type: "circle"
+                },
+
+                // Particle transparency
+                opacity: {
+                    value: 0.7,
+                    random: true
+                },
+
+                // Particle size
+                size: {
+                    value: 8,
+                    random: true
+                },
+
+                // Connecting lines
+                line_linked: {
+                    enable: true,
+                    distance: 150,
+                    color: "#d4a017",
+                    opacity: 0.4,
+                    width: 1.5
+                },
+
+                // Particle movement
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: "none",
+                    random: false,
+                    straight: false,
+                    out_mode: "out",
+                    bounce: false
+                }
+            },
+
+            // Mouse interaction
+            interactivity: {
+
+                detect_on: "canvas",
+
+                events: {
+
+                    onhover: {
+                        enable: true,
+                        mode: "grab"
+                    },
+
+                    onclick: {
+                        enable: true,
+                        mode: "push"
+                    },
+
+                    resize: true
+                },
+
+                // Interaction settings
+                modes: {
+
+                    grab: {
+                        distance: 140,
+                        line_linked: {
+                            opacity: 0.5
+                        }
+                    },
+
+                    push: {
+                        particles_nb: 5
+                    }
+                }
+            },
+
+            // High-resolution support
+            retina_detect: true
+
+        });
+
+    } else {
+        console.log("Particles.js library not loaded.");
+    }
+
+});
 
