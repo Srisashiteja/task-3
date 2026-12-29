@@ -420,4 +420,24 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+// Vanilla Tilt Animation
 
+document.addEventListener("DOMContentLoaded", function () {
+
+    if (typeof VanillaTilt !== "undefined") {
+
+        VanillaTilt.init(
+            document.querySelectorAll(".food-card[data-tilt]"),
+            {
+                max: 15,
+                speed: 400,
+                glare: true,
+                "max-glare": 0.3,
+                scale: 1.05,
+                perspective: 1000
+            }
+        );
+
+    }
+
+});
